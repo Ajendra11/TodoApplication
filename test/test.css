@@ -1,0 +1,624 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.mainContainer {
+  display: flex;
+  flex-direction: row;
+}
+
+/*Side Bar*/
+
+.sideBar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.25rem;
+  height: 100vh;
+  width: 18.2vw;
+  background-color: #d3d5d7;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5.5vh;
+  width: 11.64vw;
+  border: 1px solid black;
+}
+
+.profile {
+  display: flex;
+  height: 10.15vh;
+  width: 100%;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
+
+.profilePicture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 65px;
+  width: 65px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profilePicture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.information {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 0.5rem;
+  width: 70%;
+}
+
+.name {
+  font-size: 1.2rem;
+}
+
+.emailAddress {
+  font-size: 0.75rem;
+}
+
+.search,
+.dashboard,
+.pageList,
+.bin,
+.settings {
+  display: flex;
+  height: 6.08vh;
+  width: 100%;
+  align-items: center;
+  border-radius: 0.625rem;
+  margin-bottom: 0.3px;
+}
+
+.search {
+  justify-content: space-evenly;
+  background-color: #1f0322;
+}
+
+.searchButton {
+  background-color: transparent;
+  border: none;
+}
+
+.search img {
+  height: 1.5rem;
+  filter: invert(100%);
+}
+
+.search input {
+  height: 70%;
+  width: 70%;
+  font-size: 1rem;
+  align-content: center;
+  color: white;
+  background-color: transparent;
+  border: none;
+}
+
+.search input:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.search input::placeholder {
+  color: white;
+  opacity: 0.8;
+}
+
+.dashboard,
+.pagesHeading,
+.bin,
+.settings {
+  justify-content: space-evenly;
+  padding-left: 10px;
+}
+
+.dashboard div,
+.bin div,
+.settings div {
+  width: 80%;
+  padding-left: 6px;
+}
+.pagesHeading div {
+  width: 80%;
+  padding-left: 4px;
+}
+
+.dashboard a {
+  text-decoration: none;
+  color: black;
+}
+
+.pages {
+  display: flex;
+  height: 50vh;
+  width: 100%;
+  flex-direction: column;
+  border-radius: 10px;
+}
+
+.pagesHeading {
+  display: flex;
+  height: 6.08vh;
+  width: 100%;
+  border-radius: 0.625rem;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.pagesSubHeading {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pageList {
+  padding-left: 3.8rem;
+  font-size: 0.9rem;
+}
+
+.bin {
+  margin-top: 1.75rem;
+}
+
+.pageList:hover,
+.addPage:hover,
+.searchButton:hover,
+.dropdownButton:hover {
+  cursor: pointer;
+}
+
+.copyright {
+  font-size: 0.5rem;
+}
+
+.dashboard:hover,
+.pageList:hover,
+.bin:hover,
+.settings:hover {
+  background-color: #9aa0a8;
+}
+
+/*Main Container*/
+.main {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 81.8vw;
+}
+
+.workTodos {
+  display: none;
+}
+
+.personalWorks {
+  display: block;
+}
+
+.heraldInternship {
+  display: none;
+}
+
+.sortBy {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 6.08vh;
+  width: 24.45vh;
+  margin: 4rem 4rem 0rem auto;
+  padding: 1rem;
+  background-color: #b7d1db;
+  border-radius: 25px;
+  font-size: 0.85rem;
+}
+
+.sortBySubHeading {
+  width: 40%;
+  margin-left: 0.5rem;
+}
+
+.filter {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 60%;
+  /* margin-left: -1rem; */
+}
+
+.dropdownButton {
+  padding-top: 0.2rem;
+  border: none;
+  background-color: transparent;
+}
+
+.todoCollection {
+  height: 65vh;
+  width: 100%;
+  /* border: 1px solid black; */
+}
+
+.todoHeading {
+  display: flex;
+  height: 7.3vh;
+  width: 86%;
+  background-color: #187795;
+  margin: 1rem 4rem 1rem auto;
+  border-radius: 20px;
+  color: white;
+}
+
+.task,
+.deadline,
+.mode,
+.priority,
+.action {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.task {
+  width: 40%;
+}
+.deadline,
+.mode,
+.priority {
+  width: 13%;
+}
+
+.action {
+  width: 17%;
+}
+
+.todoTaskList {
+  display: flex;
+  width: 100%;
+  height: 9.5vh;
+  align-items: center;
+  margin: 0rem 4rem 0rem auto;
+  font-size: 0.9rem;
+}
+
+.status {
+  height: 2.5rem;
+  width: 2.5rem;
+  margin-left: 2rem;
+  border: 1px solid black;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.todoList {
+  display: flex;
+  height: 7.3vh;
+  width: 86%;
+  background-color: #b7d1db;
+  margin: 1rem 4rem 1rem auto;
+  border-radius: 20px;
+  color: black;
+  padding-left: 0.75rem;
+}
+.serialNumber,
+.days,
+.modeIcon,
+.priorityIcon,
+.actionIcon1,
+.actionIcon2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.taskName {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 0.75rem;
+  width: 38.5%;
+}
+.days,
+.modeIcon,
+.priorityIcon {
+  width: 13%;
+}
+
+.modeIcon img {
+  height: 1.5rem;
+}
+
+.priorityIcon .lowPriority {
+  height: 1.5rem;
+  width: 1.5rem;
+  border-radius: 50%;
+  background-color: red;
+}
+
+.priorityIcon .mediumPriority {
+  height: 1.5rem;
+  width: 1.5rem;
+  border-radius: 50%;
+  background-color: rgb(255, 132, 0);
+}
+
+.priorityIcon .highPriority {
+  height: 1.5rem;
+  width: 1.5rem;
+  border-radius: 50%;
+  background-color: green;
+}
+
+.actionIcon {
+  display: flex;
+  justify-content: space-evenly;
+  width: 19%;
+}
+
+.actionIcon1 img,
+.actionIcon2 img {
+  height: 1.5rem;
+}
+
+.status:hover {
+  cursor: pointer;
+}
+
+.addTask {
+  display: flex;
+  height: 6.08vh;
+  width: 8.5vw;
+  align-items: center;
+  justify-content: flex-start;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #b7d1db;
+  color: white;
+  margin: 0.5rem auto;
+}
+
+.addTask img {
+  margin-left: 0.5rem;
+  filter: brightness(0) invert(1);
+}
+
+.addTask div {
+  font-size: 1rem;
+  margin-left: 0.4rem;
+}
+
+.addTask:hover {
+  cursor: pointer;
+  background-color: #187795;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(0, 0, 0, 0.5); /* dark background */
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  border: 1px solid black;
+}
+
+.popupContent {
+  display: flex;
+  flex-direction: column;
+  width: 44.53vw;
+  height: 54.74vh;
+  top: 22%;
+  left: 25%;
+  background-color: #f5f5f5;
+  border-radius: 20px;
+  align-items: center;
+}
+
+.popupUpper {
+  display: flex;
+  justify-content: flex-end;
+  margin-left: 37.5rem;
+  margin-top: 0.25rem;
+}
+
+.popupUpper img {
+  height: 1.5rem;
+  width: 1.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.popupMiddle {
+  height: 75%;
+  width: 100%;
+}
+.popupMiddle .title {
+  padding-left: 3rem;
+  padding-top: 1rem;
+}
+
+.titleName {
+  height: 3rem;
+  width: 92%;
+  padding-left: 0.5rem;
+  border-radius: 0.75rem;
+  margin-top: 0.5rem;
+  border: 1px solid black;
+}
+
+.popupMiddle .description {
+  padding-left: 3rem;
+  padding-top: 1rem;
+}
+
+.descriptionName {
+  height: 5rem;
+  width: 92%;
+  padding-left: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 0.75rem;
+  resize: none;
+  border: 1px solid black;
+}
+
+/* Mode */
+
+.popupMiddle .mode {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 15%;
+  margin-top: 0.5rem;
+  justify-content: space-evenly;
+}
+
+.popupMiddle .mode div div img {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.5rem;
+  margin-top: 0.1rem;
+}
+
+.modeHeading {
+  background-color: #000;
+}
+
+.modeHeadingText {
+  padding: 0 0.5rem;
+  background-color: #000;
+  color: white;
+}
+
+.modeHeading,
+.work,
+.education,
+.fitness,
+.others {
+  display: flex;
+  width: fit-content;
+  padding: 0.5rem;
+  justify-content: space-evenly;
+  border: 1px solid black;
+  border-radius: 1rem;
+}
+
+.work:hover,
+.education:hover,
+.fitness:hover,
+.others:hover {
+  cursor: pointer;
+  background-color: #d3d5d7;
+}
+
+.modeHeading .modeHeadingImage {
+  width: 30%;
+}
+
+/* Priority */
+
+.popupMiddle .priority {
+  display: flex;
+  width: 100%;
+  height: 15%;
+  justify-content: space-evenly;
+}
+
+.priorityHeading {
+  border: 1px solid black;
+  padding: 0.35rem 1rem;
+  border-radius: 0.75rem;
+  background-color: #aeaeae;
+  border: none;
+}
+
+.popupMiddle .priority .low,
+.medium,
+.high {
+  border: 1px solid black;
+  padding: 0.25rem 1rem;
+  border-radius: 0.75rem;
+}
+
+.popupMiddle .priority .low,
+.medium,
+.high:hover {
+  cursor: pointer;
+}
+
+.low:hover {
+  background-color: #ff4400;
+}
+
+.medium:hover {
+  background-color: #ffae51;
+}
+
+.high:hover {
+  background-color: #0c9b01;
+}
+
+.popupLower {
+  display: flex;
+  height: 3.5rem;
+  width: 100%;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.popupLower .cancel {
+  display: flex;
+  height: 80%;
+  width: 20%;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  margin-right: 1rem;
+  background-color: #dc5858;
+  color: white;
+}
+
+.cancel:hover {
+  cursor: pointer;
+}
+
+.confirm:hover {
+  cursor: pointer;
+}
+
+.popupLower .confirm {
+  display: flex;
+  height: 80%;
+  width: 20%;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  margin-right: 2rem;
+  background-color: #42c323;
+  color: white;
+}

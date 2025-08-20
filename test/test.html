@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="test.css" />
+  </head>
+  <body>
+    <div class="mainContainer">
+      <!-- Sidebar -->
+      <div class="sideBar">
+        <!-- Logo -->
+        <div class="logo">Todosss</div>
+
+        <!-- Profile Section -->
+        <div class="profile">
+          <div class="profilePicture">
+            <img src="Images/digital-photo.JPG" alt="Profile Picture" />
+          </div>
+          <div class="information">
+            <div class="name">Prayush Mulmi</div>
+            <div class="emailAddress">prayush.mulmi04@gmail.com</div>
+          </div>
+        </div>
+
+        <!-- SearchBar -->
+        <div class="search">
+          <button class="searchButton">
+            <img src="Images/magnifying-glass.svg" alt="" />
+          </button>
+          <input type="text" placeholder="Search Todos" />
+        </div>
+
+        <!-- Dashboard -->
+        <div class="dashboard">
+          <img src="Images/dashboard.svg" alt="Dashboard" />
+          <div><a href="http://localhost:3000/dashboard">Dashboard</a></div>
+        </div>
+
+        <!-- Pages -->
+        <div class="pages">
+          <div class="pagesHeading">
+            <img src="Images/pages.svg" alt="Pages" />
+            <div class="pagesSubHeading">
+              <div>Pages</div>
+              <img class="addPage" src="Images/plus.svg" alt="Add" />
+            </div>
+          </div>
+          <div class="pageList">Work Todos</div>
+          <div class="pageList">Personal Work</div>
+          <div class="pageList">Herald Internship</div>
+        </div>
+
+        <!-- Bin -->
+        <div class="bin">
+          <img src="Images/bin.svg" alt="Bin" />
+          <div>Bin</div>
+        </div>
+
+        <!-- Settings -->
+        <div class="settings">
+          <img src="Images/settings.svg" alt="Settings" />
+          <div>Settings</div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="copyright">
+          Copyright © 2025 Prayush. All rights reserved.
+        </div>
+      </div>
+      <div class="main">
+        <section class="workTodos">
+          <!-- Filter -->
+          <div class="sortBy">
+            <div class="sortBySubHeading">Sort By :</div>
+            <div class="filter">
+              <div>Default</div>
+              <button class="dropdownButton">
+                <img src="Images/dropdown.svg" alt="" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Task Heading -->
+          <div class="todoHeading">
+            <div class="task">Task</div>
+            <div class="deadline">Deadline</div>
+            <div class="mode">Mode</div>
+            <div class="priority">Priority</div>
+            <div class="action">Actions</div>
+          </div>
+
+          <!-- Todo Lists -->
+          <div class="todoCollection">
+            <div class="todoTaskList">
+              <div class="status"></div>
+              <div class="todoList">
+                <div class="serialNumber">1.</div>
+                <div class="taskName">Check Lab-01 Mander for UPC.</div>
+                <div class="days">1 day</div>
+                <div class="modeIcon">
+                  <img src="Images/personal.svg" alt="" />
+                </div>
+                <div class="priorityIcon">
+                  <div class="lowPriority"></div>
+                </div>
+                <div class="actionIcon">
+                  <div class="actionIcon1">
+                    <img src="Images/edit.svg" alt="" />
+                  </div>
+                  <div class="actionIcon2">
+                    <img src="Images/delete.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="todoTaskList">
+              <div class="status"></div>
+              <div class="todoList">
+                <div class="serialNumber">2.</div>
+                <div class="taskName">Finish DSA Assignment</div>
+                <div class="days">2 days</div>
+                <div class="modeIcon">
+                  <img src="Images/personal.svg" alt="" />
+                </div>
+                <div class="priorityIcon">
+                  <div class="HighPriority"></div>
+                </div>
+                <div class="actionIcon">
+                  <div class="actionIcon1">
+                    <img src="Images/edit.svg" alt="" />
+                  </div>
+                  <div class="actionIcon2">
+                    <img src="Images/delete.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="personalWorks">
+          <!-- Filter -->
+          <div class="sortBy">
+            <div class="sortBySubHeading">Sort By :</div>
+            <div class="filter">
+              <div>Default</div>
+              <button class="dropdownButton">
+                <img src="Images/dropdown.svg" alt="" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Task Heading -->
+          <div class="todoHeading">
+            <div class="task">Task</div>
+            <div class="deadline">Deadline</div>
+            <div class="mode">Mode</div>
+            <div class="priority">Priority</div>
+            <div class="action">Actions</div>
+          </div>
+
+          <!-- Todo Lists -->
+          <div class="todoCollection">
+            <div class="todoTaskList">
+              <div class="status"></div>
+              <div class="todoList">
+                <div class="serialNumber">1.</div>
+                <div class="taskName">
+                  Finish To-do Application Website (Both Frontend and Backend)
+                </div>
+                <div class="days">3 days</div>
+                <div class="modeIcon">
+                  <img src="Images/personal.svg" alt="" />
+                </div>
+                <div class="priorityIcon">
+                  <div class="highPriority"></div>
+                </div>
+                <div class="actionIcon">
+                  <div class="actionIcon1">
+                    <img src="Images/edit.svg" alt="" />
+                  </div>
+                  <div class="actionIcon2">
+                    <img src="Images/delete.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="todoTaskList">
+              <div class="status"></div>
+              <div class="todoList">
+                <div class="serialNumber">2.</div>
+                <div class="taskName">Finish DSA Workshop 1 and 2.</div>
+                <div class="days">1 week</div>
+                <div class="modeIcon">
+                  <img src="Images/personal.svg" alt="" />
+                </div>
+                <div class="priorityIcon">
+                  <div class="mediumPriority"></div>
+                </div>
+                <div class="actionIcon">
+                  <div class="actionIcon1">
+                    <img src="Images/edit.svg" alt="" />
+                  </div>
+                  <div class="actionIcon2">
+                    <img src="Images/delete.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="heraldInternship">
+          <!-- Filter -->
+          <div class="sortBy">
+            <div class="sortBySubHeading">Sort By :</div>
+            <div class="filter">
+              <div>Default</div>
+              <button class="dropdownButton">
+                <img src="Images/dropdown.svg" alt="" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Task Heading -->
+          <div class="todoHeading">
+            <div class="task">Task</div>
+            <div class="deadline">Deadline</div>
+            <div class="mode">Mode</div>
+            <div class="priority">Priority</div>
+            <div class="action">Actions</div>
+          </div>
+
+          <!-- Todo Lists -->
+          <div class="todoCollection">
+            <div class="todoTaskList">
+              <div class="status"></div>
+              <div class="todoList">
+                <div class="serialNumber">1.</div>
+                <div class="taskName">Check Lab-01 Mander for UPC.</div>
+                <div class="days">1 day</div>
+                <div class="modeIcon">
+                  <img src="Images/personal.svg" alt="" />
+                </div>
+                <div class="priorityIcon">
+                  <div class="lowPriority"></div>
+                </div>
+                <div class="actionIcon">
+                  <div class="actionIcon1">
+                    <img src="Images/edit.svg" alt="" />
+                  </div>
+                  <div class="actionIcon2">
+                    <img src="Images/delete.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="todoTaskList">
+              <div class="status"></div>
+              <div class="todoList">
+                <div class="serialNumber">2.</div>
+                <div class="taskName">Finish DSA Assignment</div>
+                <div class="days">2 days</div>
+                <div class="modeIcon">
+                  <img src="Images/personal.svg" alt="" />
+                </div>
+                <div class="priorityIcon">
+                  <div class="HighPriority"></div>
+                </div>
+                <div class="actionIcon">
+                  <div class="actionIcon1">
+                    <img src="Images/edit.svg" alt="" />
+                  </div>
+                  <div class="actionIcon2">
+                    <img src="Images/delete.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <button class="addTask">
+          <img src="Images/plus.svg" alt="Add" />
+          <div>Add Task</div>
+        </button>
+      </div>
+
+      <!-- Add Task PopUp -->
+      <div class="popup">
+        <div class="popupContent">
+          <div class="popupUpper">
+            <img src="Images/close.svg" alt="Cross" id="close" />
+          </div>
+          <div class="popupMiddle">
+            <div class="title">
+              <div class="titleHeading">Title</div>
+              <input
+                type="text"
+                class="titleName"
+                placeholder="Enter the Task."
+              />
+            </div>
+            <div class="description">
+              <div class="descriptionHeading">Description</div>
+              <input
+                type="text"
+                class="descriptionName"
+                placeholder="Description For the Task."
+              />
+            </div>
+            <div class="mode">
+              <div class="modeHeading">
+                <div class="modeHeadingText">Mode</div>
+              </div>
+              <div class="work">
+                <div class="workImage">
+                  <img src="Images/work.svg" alt="" />
+                </div>
+                <div class="workText">Work</div>
+              </div>
+              <div class="education">
+                <div class="educationImage">
+                  <img src="Images/education.svg" alt="" />
+                </div>
+                <div class="educationText">Education</div>
+              </div>
+              <div class="fitness">
+                <div class="fitnessImage">
+                  <img src="Images/fitness.svg" alt="" />
+                </div>
+                <div class="fitnessText">Fitness</div>
+              </div>
+              <div class="others">
+                <div class="othersImage">
+                  <img src="Images/personal.svg" alt="" />
+                </div>
+                <div class="othersText">Others</div>
+              </div>
+            </div>
+            <div class="priority">
+              <div class="priorityHeading">Priority</div>
+              <div class="low">Low</div>
+              <div class="medium">Medium</div>
+              <div class="high">High</div>
+            </div>
+          </div>
+          <div class="popupLower">
+            <div class="cancel">Cancel</div>
+            <div class="confirm">Confirm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="test.js"></script>
+</html>

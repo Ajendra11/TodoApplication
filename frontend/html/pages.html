@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List Dashboard</title>
+    <link rel="stylesheet" href="css/pages.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <!-- User Profile -->
+            <div class="user-profile">
+                <div class="user-info">
+                    <div class="avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" alt="User Avatar">
+                    </div>
+                    <div class="user-details">
+                        <h2>Welcome back, Sarah!</h2>
+                        <p>sarah@example.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navigation">
+                <ul>
+                    <li class="nav-item active">
+                        <i class="fas fa-home"></i>
+                        <span>Dashboard</span>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fas fa-list"></i>
+                        <span>My Tasks</span>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fas fa-calendar"></i>
+                        <span>Calendar</span>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fas fa-star"></i>
+                        <span>Important</span>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fas fa-users"></i>
+                        <span>Team</span>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fas fa-cog"></i>
+                        <span>Settings</span>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Progress Stats -->
+            <div class="progress-stats">
+                <div class="stats-card">
+                    <h3>Today's Progress</h3>
+                    <div class="progress-info">
+                        <div class="progress-text">
+                            <span>Completed</span>
+                            <span id="progress-count">2/4</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <div class="progress-percentage" id="progress-percentage">50% of tasks completed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-content">
+                    <div class="header-title">
+                        <h1>My Tasks</h1>
+                        <p>Manage your daily tasks efficiently</p>
+                    </div>
+                    <div class="header-actions">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search tasks..." id="search-input">
+                        </div>
+                        <button class="add-task-btn" id="add-task-btn">
+                            <i class="fas fa-plus"></i>
+                            Add Task
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <main class="content">
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <span class="stat-label">Total Tasks</span>
+                        </div>
+                        <div class="stat-value" id="total-tasks">4</div>
+                        <div class="stat-description">Active projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <span class="stat-label">Completed</span>
+                        </div>
+                        <div class="stat-value completed" id="completed-tasks">2</div>
+                        <div class="stat-description">Tasks finished</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <span class="stat-label">Pending</span>
+                        </div>
+                        <div class="stat-value pending" id="pending-tasks">2</div>
+                        <div class="stat-description">Need attention</div>
+                    </div>
+                </div>
+
+                <!-- Task List -->
+                <div class="task-list-container">
+                    <div class="task-list-header">
+                        <h2>Recent Tasks</h2>
+                    </div>
+                    <div class="task-list" id="task-list">
+                        <!-- Tasks will be populated by JavaScript -->
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <!-- Task Popup -->
+<div class="popup" style="display:none;">
+  <div class="popup-content">
+    <h2>Add/Edit Task</h2>
+    <label>Title</label>
+    <input type="text" class="titleName" placeholder="Task Title">
+    <label>Description</label>
+    <textarea class="descriptionName" placeholder="Task Description"></textarea>
+    <label>Deadline</label>
+    <input type="date" class="deadlineInput">
+
+    <!-- Mode Selection -->
+    <div class="mode">
+      <div class="work">Work</div>
+      <div class="education">Education</div>
+      <div class="fitness">Fitness</div>
+      <div class="others">Others</div>
+    </div>
+
+    <!-- Priority Selection -->
+    <div class="priority">
+      <div class="low">Low</div>
+      <div class="medium">Medium</div>
+      <div class="high">High</div>
+    </div>
+
+    <div class="popup-buttons">
+      <button id="confirm">Save</button>
+      <button id="cancel">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
